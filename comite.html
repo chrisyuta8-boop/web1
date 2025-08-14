@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>COMITE_D'ORGANISATION</title>
+<link rel="stylesheet" type="text/css" href="C:/MonTP/styles/style.css">
+	<div>
+		<ul>
+			<li><a href="historique.html">Historique du département</a></li>
+		<li><a href="vision.html">vision du département</a></li>
+		<li><a href="conclusion.html">conclusion</a></li>
+		<li><a href="accueil.html">retour à l'accueil</a></li></ul>
+<img src="C:/MonTP/images/C.jpg"></div>
+	<style>
+	#diapo{
+		width: 500px;
+		height: 400px;
+		border: 2px solid #333;
+		margin: 30px;
+		padding: 5px;
+	}
+	</style>
+</head>
+<body>
+	<form><h4 style="color: blue; margin: 10px; padding: 10px;">1.Organisation du département</h4>
+<p style="margin: 10px; padding: 10px;">Il s’agit de l’équipe dirigeante (le comité) tout en tenant compte de leurs prénoms et noms,
+fonction, sexe et enfin une colonne d'observation
+Cependant le département est organisé de la manière suivante :</p>
+<table border="1" style="margin: 10px; padding: 10px;">
+		<tr style="background: blue; color: white;">
+		<td>PRENOM</td>
+	<td>NOM</td>
+	<td>FONCTION</td>
+	<td>SEXE</td>
+	<td>OBSERVATION</td>
+	</tr>
+	<tr>
+		<th style="font-size: 14px;">Charly</th>
+	<th style="font-size: 14px;">MAMPUYA</th>
+	<th style="font-size: 14px;">Prés.Soutient</th>
+	<th style="font-size: 14px;">F</th>
+	<th style="font-size: 14px;">-</th>
+	</tr>
+	<tr>
+		<th style="font-size: 14px;">Joseph De Dieu</th>
+	<th style="font-size: 14px;">M'GANZA</th>
+	<th style="font-size: 14px;">Prés. Du département</th>
+	<th style="font-size: 14px;">M</th>
+	<th style="font-size: 14px;">-</th>
+	</tr>
+	<tr>
+		<th style="font-size: 14px;">Christian</th>
+	<th style="font-size: 14px;">DJONGO</th>
+	<th style="font-size: 14px;">Vice Président du département</th>
+	<th style="font-size: 14px;">M</th>
+	<th style="font-size: 14px;">-</th>
+	</tr>
+	<tr>
+		<th>Bénédicte</th>
+	<th style="font-size: 14px;">OMARI</th>
+	<th style="font-size: 14px;">Caissière et Disciplinaire</th>
+	<th style="font-size: 14px;">F</th>
+	<th style="font-size: 14px;">-</th>
+	</tr>
+	<tr>
+		<th style="font-size: 14px;">Michel</th>
+	<th style="font-size: 14px;">LOMBA</th>
+	<th style="font-size: 14px;">Recouvreur</th>
+	<th style="font-size: 14px;">M</th>
+	<th style="font-size: 14px;">-</th>
+	</tr>
+	<tr>
+		<th style="font-size: 14px;">Hélène</th>
+	<th style="font-size: 14px;">WALO</th>
+	<th style="font-size: 14px;">Disciplinaire Adjointe</th>
+	<th style="font-size: 14px;">F</th>
+	<th style="font-size: 14px;">-</th>
+	</tr>
+</table></form>
+<img id="diapo" src="C:/MonTP/images/chris.jpg" alt="Diaporama">
+		<script>
+			let images = ["C:/MonTP/images/CEP.jpg", "C:/MonTP/images/chris.jpg", "C:/MonTP/images/JPC.jpg", "C:/MonTP/images/C.jpg"];
+			let index = 0;
+			function defilerImages(){
+				index++;
+				if (index >= images.length) {
+					index = 0;
+				}
+				document.getElementById("diapo").src = images[index];
+			}
+			setInterval(defilerImages, 3000);
+		</script>
+
+</body>
+</html>

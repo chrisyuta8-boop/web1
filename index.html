@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Département des protocoles</title>
+	<link rel="stylesheet" type="text/css" href="styles/style.css">
+	<style>
+	#diapo{
+		width: 900px;
+		height: 800px;
+		border: 2px solid #333;
+		margin: 30px;
+		padding: 5px;
+	}
+	</style>
+</head>
+<body>
+	<form>Bienvenu au service d'accueil de la 45è Communauté Evangélique de Pentecôte de la paroisse Nazareth à Kisangani</form>
+		<div>
+			<ul>
+				<li><a href="historique.html">Historique du département</a><br></li>
+				<li><a href="comite.html">Comité de gestion</a><br></li>
+				<li><a href="vision.html">vision du département</a><br></li>
+				<li><a href="conclusion.html">Conclusion</a><br></li>
+			</ul>
+		</div>
+		<h2 style="text-align: left; margin:10px; padding:10px;">défilement automatique des images</h2>
+		<img id="diapo" src="C:/MonTP/images/chris.jpg" alt="Diaporama">
+		<script>
+			let images = ["C:/MonTP/images/CEP.jpg", "C:/MonTP/images/chris.jpg", "C:/MonTP/images/JPC.jpg", "C:/MonTP/images/C.jpg"];
+			let index = 0;
+			function defilerImages(){
+				index++;
+				if (index >= images.length) {
+					index = 0;
+				}
+				document.getElementById("diapo").src = images[index];
+			}
+			setInterval(defilerImages, 3000);
+		</script>
+</body>
+</html>
